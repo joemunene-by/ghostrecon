@@ -1,0 +1,27 @@
+[
+  {
+    "issuer_ca_id": 1,
+    "common_name": "www.example.com",
+    "name_value": "www.example.com\nexample.com"
+  },
+  {
+    "issuer_ca_id": 2,
+    "common_name": "*.api.example.com",
+    "name_value": "*.api.example.com\napi.example.com"
+  },
+  {
+    "issuer_ca_id": 3,
+    "common_name": "mail.example.com",
+    "name_value": "mail.example.com"
+  },
+  {
+    "issuer_ca_id": 4,
+    "common_name": "admin@example.com",
+    "name_value": "dev.example.com\nstaging.example.com"
+  },
+  {
+    "issuer_ca_id": 5,
+    "common_name": "unrelated.notexample.org",
+    "name_value": "unrelated.notexample.org"
+  }
+]

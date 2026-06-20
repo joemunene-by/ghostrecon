@@ -1,0 +1,8 @@
+[
+  ["original"],
+  ["http://www.example.com/"],
+  ["http://www.example.com/login"],
+  ["https://api.example.com/v1/status"],
+  ["https://example.com/robots.txt"],
+  ["http://other.notexample.org/should-be-ignored"]
+]

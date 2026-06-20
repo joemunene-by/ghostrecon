@@ -1,0 +1,16 @@
+# Example ghostrecon configuration.
+# Pass with: ghostrecon scan example.com --config ghostrecon.example.yaml
+# CLI flags override any value set here.
+
+timeout: 20.0          # per-request timeout in seconds
+concurrency: 10        # maximum concurrent operations
+retries: 3             # request retries before giving up
+backoff: 0.5           # base for exponential backoff (seconds)
+rate_limit: 0.0        # minimum seconds between requests per collector (0 disables)
+wayback_limit: 200     # maximum Wayback URLs to fetch
+
+enabled_collectors:
+  - crtsh
+  - dns
+  - wayback
+  - resolve
