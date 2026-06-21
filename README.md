@@ -1,3 +1,7 @@
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![Python](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org)
+[![Part of GhostSuite](https://img.shields.io/badge/part%20of-GhostSuite-6f42c1)](https://github.com/joemunene-by/ghostsuite)
+
 <p align="center">
   <img src="assets/logo.svg" width="120" height="120" alt="ghostrecon logo">
 </p>
