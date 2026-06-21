@@ -1,4 +1,8 @@
-# ghostrecon
+<p align="center">
+  <img src="assets/logo.svg" width="120" height="120" alt="ghostrecon logo">
+</p>
+
+<h1 align="center">ghostrecon</h1>
 
 Passive OSINT reconnaissance framework for authorized security assessments.
 
